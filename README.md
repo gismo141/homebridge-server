@@ -2,6 +2,8 @@
 
 [![NPM](https://nodei.co/npm/homebridge-server.png?downloads=true&downloadRank=true&stars=true)](https://nodei.co/npm/homebridge-server/)
 
+**This repo is not maintained anymore. Please use [homebridge-config-ui-x](https://github.com/homebridge/homebridge-config-ui-x) instead!**
+
 # Homebridge Server - a plugin to configure your Homebridge-devices in your Browser
 
 The purpose of this plugin is to change your homebridge configuration via the webbrowser.
